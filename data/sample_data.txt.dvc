@@ -1,5 +1,5 @@
 outs:
-- md5: 94f8573baea7087bdfb5323eeb0715d3
-  size: 39
+- md5: f3199ae4a958b662a74b61b5fb8d5427
+  size: 82
   hash: md5
   path: sample_data.txt
